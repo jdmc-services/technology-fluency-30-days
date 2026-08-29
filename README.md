@@ -1,150 +1,151 @@
 # Technology Fluency: 30 Days
 
-This repository supports a 30-day technology fluency learning path.
+### Learn it. Explain it. Apply it.
 
-The goal is simple:
+Technology Fluency: 30 Days is a practical learning and workforce-development series created by **James D. McClain, MBA**.
 
-Help learners understand technology concepts, explain them clearly, and apply them in real-world environments.
+The program helps learners understand essential technology concepts, explain them clearly, connect them to real work, and communicate their value during interviews and leadership conversations.
 
-This is designed for:
+This is not a collection of memorized definitions. It is a structured pathway for developing technical confidence, professional communication, career readiness, and practical technology judgment.
 
-- Students
-- Career changers
-- IT support professionals
-- Cybersecurity beginners
-- Consultants
-- Leaders
-- Anyone trying to build stronger technology confidence
+## Who This Is For
 
-## What This Repository Provides
+* Students building foundational technology knowledge
+* Career changers preparing for technology roles
+* IT support and entry-level technology professionals
+* Cybersecurity and cloud-computing beginners
+* Educators developing applied learning activities
+* Recruiters and hiring managers evaluating technology fluency
+* Consultants translating technical concepts into client value
+* Executives connecting technology decisions with risk and business impact
+* Anyone seeking greater confidence when discussing technology
 
-This repository is more than a list of technology definitions.
+## Learning Outcomes
 
-It is a learning and career-readiness resource designed to help people:
+Participants use this series to:
 
-- Learn core technology concepts
-- Explain those concepts clearly
-- Connect concepts to real work
-- Prepare for interviews
-- Build stronger technical communication
-- Support better hiring conversations
-
-## Resource Templates
-
-This repository includes templates for three audiences:
-
-### Students
-
-Study templates, concept review sheets, and reflection tools to help learners understand and explain technology concepts.
-
-### Career Changers
-
-Interview, resume, and LinkedIn templates to help learners turn technical knowledge into career language.
-
-### Recruiters and Hiring Managers
-
-Screening and evaluation templates to help identify whether candidates understand technology beyond memorized definitions.
+* Understand essential technology concepts
+* Explain technical ideas in plain language
+* Connect concepts to workplace situations
+* Strengthen interview responses
+* Improve technical and executive communication
+* Recognize cybersecurity, infrastructure, cloud, and AI connections
+* Translate technical knowledge into professional value
+* Build confidence through consistent, applied learning
 
 ## Learning Method
 
-Each concept includes:
+Each lesson follows a consistent structure:
 
-- Plain-English explanation
-- Why it matters at work
-- Interview-ready answer
-- Leadership-ready answer
-- How it connects to other technology
-- Practice exercise
-- Reflection question
-- 
-## Resource Templates
+1. **Plain-language explanation** — What the concept means
+2. **Workplace relevance** — Why the concept matters
+3. **Interview-ready answer** — How to explain it during a job interview
+4. **Leadership-ready answer** — How to connect it with risk, operations, cost, or strategy
+5. **Technology connections** — How it relates to AI, cybersecurity, infrastructure, and business
+6. **Practice exercise** — How to apply the concept
+7. **Reflection question** — How to reinforce understanding
 
-This repository also includes practical templates for different audiences.
+## Published Lessons
 
-### Student Resources
+The first 10 lessons are currently available in this repository.
 
-Templates to help learners study, review, reflect, and explain each concept clearly.
+| Day | Concept                    | Lesson                                              |
+| --- | -------------------------- | --------------------------------------------------- |
+| 1   | Domain Name System         | [DNS](day-01-dns/)                                  |
+| 2   | Multifactor Authentication | [MFA](day-02-mfa/)                                  |
+| 3   | AI Reliability             | [AI Hallucination](day-03-ai-hallucination/)        |
+| 4   | Information Management     | [Data vs. Information](day-04-data-vs-information/) |
+| 5   | System Integration         | [API](day-05-api/)                                  |
+| 6   | Data Protection            | [Encryption](day-06-encryption/)                    |
+| 7   | IT Service Management      | [Help Desk Ticket](day-07-help-desk-ticket/)        |
+| 8   | Network Communication      | [IP Address](day-08-ip-address/)                    |
+| 9   | Network Security           | [Firewall](day-09-firewall/)                        |
+| 10  | Modern Infrastructure      | [Cloud Computing](day-10-cloud-computing/)          |
 
-### Career Changer Resources
+Lessons 11–30 will extend the pathway across cybersecurity, infrastructure, cloud computing, artificial intelligence, operations, resilience, governance, and professional communication.
 
-Templates to help learners turn technology concepts into interview answers, resume language, and LinkedIn learning posts.
+## Audience Resources
 
-### Recruiter Resources
+The repository includes practical resources for several audiences.
 
-Templates to help recruiters and hiring managers evaluate whether candidates understand technology concepts beyond memorized definitions.
+### [Student Resources](student-resources/)
 
-### Consultant Resources
+Study, review, reflection, and concept-explanation tools that help learners move beyond memorization.
 
-Discovery, assessment, risk, recommendation, and executive briefing templates to help consultants turn technology concepts into advisory conversations.
+### [Career-Changer Resources](career-changer-resources/)
 
-Consultants can use these templates to:
+Templates for converting technical knowledge into interview answers, résumé language, professional-development goals, and career narratives.
 
-- Ask better client discovery questions
-- Assess technology maturity
-- Identify operational, security, and governance risks
-- Convert findings into recommendations
-- Brief executives in plain business language
+### [Recruiter Resources](recruiter-resources/)
 
-### Executive Resources
+Screening and evaluation tools that help recruiters and hiring managers distinguish applied understanding from memorized terminology.
 
-Executive summary, business risk, governance, decision-question, and board-level explanation templates to help leaders understand why technology concepts matter to operations, security, cost, resilience, and AI-era readiness.
+### [Consultant Resources](consultant-resources/)
 
-Executives and leaders can use these templates to:
+Discovery, assessment, risk, recommendation, and executive-briefing templates for converting technical concepts into advisory conversations.
 
-- Understand technical concepts without unnecessary jargon
-- Ask better decision questions
-- Connect technology to business risk
-- Improve governance conversations
-- Evaluate operational and security impact
+### [Executive Resources](executive-resources/)
 
-### Worksheets
+Business-risk, governance, decision-question, and leadership-explanation tools for connecting technology with operations, resilience, cost, security, and organizational strategy.
 
-Completed worksheets for Days 1-10 help learners move from reading definitions to practicing real understanding.
+### [Worksheets](worksheets/)
 
-Each worksheet connects the concept to:
+Applied worksheets that reinforce the first 10 concepts through exercises, reflection, technical connections, and professional communication.
 
-- AI
-- Cybersecurity
-- Infrastructure
-- Business impact
-- Interview readiness
-- Leadership communication
+### [Templates](templates/)
 
-## Who Can Use This Repository
+Reusable learning and communication templates that support consistent lesson development and practical application.
 
-This resource is designed for:
+## A Servant-Leadership Approach to Technology Education
 
-- Students building technology confidence
-- Career changers preparing for IT roles
-- Help desk and entry-level technology professionals
-- Recruiters screening for technology fluency
-- Hiring managers evaluating communication and applied understanding
-- Educators creating technology learning activities
-- Consultants and leaders who need to explain technology clearly
-- Consultants turning technology concepts into client discovery and assessment conversations
-- Executives and leaders who need business impact, risk, and governance framing
-  
-## Current Lessons
+Technology fluency creates more than technical knowledge. It helps people develop confidence, communicate their value, make better decisions, and recognize new professional possibilities.
 
-| Day | Concept |
-|---|---|
-| 1 | DNS |
-| 2 | MFA |
-| 3 | AI Hallucination |
-| 4 | Data vs. Information |
-| 5 | API |
-| 6 | Encryption |
-| 7 | Help Desk Ticket |
-| 8 | IP Address |
-| 9 | Firewall |
-| 10 | Cloud Computing |
+This project reflects a servant-leadership commitment to:
 
-## Why This Matters
+* Making technical knowledge more accessible
+* Meeting learners at their current level
+* Connecting education with economic opportunity
+* Building confidence through practical application
+* Helping professionals translate experience into career value
+* Equipping leaders to make responsible technology decisions
 
-Technology fluency is not just knowing technical terms.
+> Technology becomes transformational when people can understand it, explain it, and use it to create opportunity for themselves and others.
 
-It is the ability to understand the concept, explain it clearly, and apply it in real work.
+## Applications
+
+These materials may support:
+
+* Individual study
+* Classroom reinforcement
+* Career-development programs
+* Workforce-training workshops
+* Interview preparation
+* Team micro-learning
+* Executive technology briefings
+* Consultant discovery sessions
+* Community technology-education initiatives
 
 ## Repository Status
 
-This learning path is being built in public as part of a 30-day technology fluency series.
+**Active development**
+
+* Lessons 1–10: Published
+* Audience-resource folders: Available
+* Worksheets for Days 1–10: Available
+* Lessons 11–30: Planned for repository expansion
+
+## Privacy and Independence Statement
+
+This is an independently developed educational project.
+
+All examples are generalized, fictional, or created for educational purposes. The repository contains no confidential employer information, internal operational data, proprietary documentation, student records, or protected information from any employer, client, or educational institution.
+
+The views and materials presented here are those of the author and do not represent any employer, client, educational institution, or affiliated organization.
+
+## Author
+
+**James D. McClain, MBA**
+
+Enterprise AI | Secure Infrastructure | Cybersecurity Governance | Servant Leadership | Workforce Transformation
+
+[View the complete GitHub portfolio](https://github.com/jdmc-services)
