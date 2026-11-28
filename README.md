@@ -8,6 +8,32 @@ The program helps learners understand essential technology concepts, explain the
 
 This is not a collection of memorized definitions. It is a structured pathway for developing technical confidence, professional communication, career readiness, and practical technology judgment.
 
+
+## Start here
+
+**Status:** Lessons 1–10 are published; Lessons 11–30 remain planned. This is an educational pathway, not a certification or employment guarantee.
+
+| Your goal | Starting point |
+|---|---|
+| Begin learning | [Day 1: DNS](day-01-dns/) |
+| Practice a concept | [Worksheets](worksheets/) |
+| Prepare a professional explanation | [Career-changer resources](career-changer-resources/) |
+| Connect technology to business decisions | [Executive resources](executive-resources/) |
+| Evaluate explanations | [Recruiter resources](recruiter-resources/) |
+
+Read the Markdown lessons directly on GitHub; no software installation is required for reading.
+
+## Suggested portfolio exercise
+
+Choose a published lesson and its worksheet. Write a plain-language explanation, apply it to a fictional workplace situation, and prepare a technical explanation and a short executive recommendation.
+
+**Deliverable:** An original concept brief identifying assumptions, supporting references, how you checked accuracy, and unanswered questions. Attribute sources and explain tools or AI assistance used.
+
+## Reuse
+
+No repository-wide license file is currently present. Obtain appropriate permission before redistributing or commercially reusing materials; public access alone is not a reuse license.
+
+
 ## Who This Is For
 
 * Students building foundational technology knowledge
@@ -149,3 +175,14 @@ The views and materials presented here are those of the author and do not repres
 Enterprise AI | Secure Infrastructure | Cybersecurity Governance | Servant Leadership | Workforce Transformation
 
 [View the complete GitHub portfolio](https://github.com/jdmc-services)
+
+## Continue Exploring
+
+Part of the [James D. McClain Technology & Learning Lab](https://github.com/jdmc-services): enterprise infrastructure, cybersecurity, responsible AI, and workforce development.
+
+- [GitHub Portfolio & Skill-Validation Guide](https://github.com/jdmc-services/open-technology-learning-lab/blob/main/guides/github-portfolio-guide.md)
+- [Professional networking and employment](https://www.linkedin.com/in/jdmcclain/)
+- [Commercial advisory: JDMC Services](https://jdmcservices.com)
+- [Nonprofit education and mentoring: EmpowerTechPathway](https://empowertechpathway.org)
+
+Commercial and nonprofit activities have separate scopes. Keep inquiries and public examples free of confidential or sensitive information.
