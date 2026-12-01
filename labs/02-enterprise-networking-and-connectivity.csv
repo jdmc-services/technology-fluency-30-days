@@ -1,0 +1,7 @@
+item,value
+network,192.168.10.0/24
+gateway,192.168.10.1
+server_DNS_HTTP,192.168.10.10
+client_pool,192.168.10.100-149
+portal,portal.northstar.test
+fault_DNS,192.168.10.99

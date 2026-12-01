@@ -1,0 +1,5 @@
+option,RAM_GB,SSD_GB,modeled_cost_USD
+A,8,256,450
+B,16,512,700
+C,32,1024,1100
+analysis_workload_RAM_required,24,0,0

@@ -1,0 +1,5 @@
+field,publish_decision
+synthetic_event_id,allow_with_context
+password_or_token,exclude
+fictional_diagram,allow
+real_person_record,exclude

@@ -1,0 +1,6 @@
+device,power_W,feed
+edge_A,80,UPS_A
+edge_B,80,UPS_A
+switch,120,UPS_A
+server,300,UPS_A
+usable_UPS_energy_Wh,600,model

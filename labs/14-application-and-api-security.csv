@@ -1,0 +1,4 @@
+caller,resource_owner,action,expected
+u01,u01,read,allow
+u01,u02,read,deny
+u01,u01,delete,deny

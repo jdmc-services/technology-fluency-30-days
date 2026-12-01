@@ -1,0 +1,5 @@
+utc,user,event
+12:00,u09,login_fail
+12:01,u09,login_fail
+12:03,u09,login_fail
+12:08,u09,login_success

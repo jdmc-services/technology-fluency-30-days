@@ -1,0 +1,6 @@
+utc,event
+10:00,suspicious_login_alert
+10:05,analyst_acknowledged
+10:12,approved_session_revocation
+10:20,evidence_copy_recorded
+11:00,service_restored_pending_review

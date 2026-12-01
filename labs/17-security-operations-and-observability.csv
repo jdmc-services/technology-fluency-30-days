@@ -1,0 +1,5 @@
+utc,user,source,event,result
+09:00,u07,192.0.2.17,login,fail
+09:01,u07,192.0.2.17,login,fail
+09:02,u07,192.0.2.17,login,success
+09:03,u07,192.0.2.17,management_request,deny

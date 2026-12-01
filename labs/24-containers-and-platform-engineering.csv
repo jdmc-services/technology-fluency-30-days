@@ -1,0 +1,6 @@
+component,proposal
+image,reviewed_sample
+port,localhost_only
+data,container_writable_layer
+restart_policy,defined
+backup,not_defined
