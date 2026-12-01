@@ -60,3 +60,6 @@ Interview: How would you measure whether an AI-assisted workflow improved both q
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+Topic 15, Topic 26

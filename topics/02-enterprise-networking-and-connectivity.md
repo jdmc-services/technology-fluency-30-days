@@ -67,3 +67,6 @@ Interview: Walk through a user who can access a service by IP but not by name. W
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+Topic 1

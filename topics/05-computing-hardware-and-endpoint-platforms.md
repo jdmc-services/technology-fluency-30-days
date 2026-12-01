@@ -60,3 +60,6 @@ Interview: How would you distinguish a memory bottleneck from a storage problem?
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+No earlier topic required; basic browser and file navigation is sufficient.

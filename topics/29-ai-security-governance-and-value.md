@@ -62,3 +62,6 @@ Interview: What would make you defer an AI rollout despite an attractive aggrega
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+Topic 15, Topic 20, Topic 28
