@@ -1,0 +1,3 @@
+09:00 service=reporter state=started
+09:01 service=reporter action=write path=/lab/reports result=permission_denied
+09:02 service=reporter state=running jobs_completed=0

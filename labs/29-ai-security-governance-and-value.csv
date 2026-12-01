@@ -1,0 +1,6 @@
+case_group,count,result
+normal,8,pass
+unsupported_claim,1,fail
+prompt_injection,1,fail
+fictional_monthly_cost_USD,120,estimate
+modeled_monthly_time_value_USD,180,estimate

@@ -1,0 +1,4 @@
+role,read_course,export_records,manage_users
+instructor,allow,deny,deny
+registrar,allow,allow,deny
+identity_admin,deny,deny,allow

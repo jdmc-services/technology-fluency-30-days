@@ -1,0 +1,4 @@
+id,type,restore_minutes,reopened
+T01,incident,20,no
+T02,incident,100,yes
+T03,request,30,no

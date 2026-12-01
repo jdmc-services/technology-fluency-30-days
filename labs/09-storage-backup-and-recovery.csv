@@ -1,0 +1,5 @@
+event,time
+last_good_backup,12:00
+disruption,15:30
+restore_started,15:40
+service_accepted,17:20

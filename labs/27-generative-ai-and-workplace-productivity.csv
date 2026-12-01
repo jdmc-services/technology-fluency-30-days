@@ -1,0 +1,5 @@
+method,draft_minutes,review_minutes,rework_minutes
+manual,30,5,5
+assisted,8,12,7
+fact,portal_support_hours,09:00-17:00
+mock_claim,portal_support_hours,24_hours

@@ -1,0 +1,5 @@
+control,VM_model,managed_portal
+guest_OS_patching,customer,provider_managed_layer
+user_access,customer,customer
+data_classification,customer,customer
+service_configuration,shared_by_contract,shared_by_contract

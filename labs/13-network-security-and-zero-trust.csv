@@ -1,0 +1,5 @@
+source,destination,service,expected
+guest,management,HTTPS,deny
+staff,portal,HTTPS,allow
+management_role,edge_admin,HTTPS,allow
+guest,portal_admin,HTTPS,deny

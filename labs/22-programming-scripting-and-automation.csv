@@ -1,0 +1,4 @@
+device,days_since_seen,owner
+LAB-A,5,team_a
+LAB-B,95,team_b
+LAB-C,unknown,unknown

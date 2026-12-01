@@ -1,0 +1,7 @@
+requirement,acceptance_evidence
+connectivity,primary_backup_plan
+network_services,DNS_DHCP_tests
+access,allowed_denied_matrix
+monitoring,synthetic_case_timeline
+recovery,restore_test_or_explicit_plan
+AI,draft_only_and_abstention_tests

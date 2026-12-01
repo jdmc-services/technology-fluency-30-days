@@ -1,0 +1,4 @@
+device,enrolled,encrypted,patch_age_days,owner
+LAB-A,yes,yes,12,Northstar
+LAB-B,yes,no,80,Northstar
+LAB-C,no,unknown,unknown,personal

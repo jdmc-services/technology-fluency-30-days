@@ -1,0 +1,7 @@
+event,result
+SIP_INVITE,received
+SIP_200_OK,received
+SIP_ACK,received
+RTP_path_A,allowed
+RTP_path_B,denied
+user_report,one_way_audio

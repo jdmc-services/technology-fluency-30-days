@@ -1,0 +1,4 @@
+room,signal_dBm,channel_utilization_pct,portal_pass
+A,-48,88,no
+B,-78,22,no
+C,-55,31,yes
