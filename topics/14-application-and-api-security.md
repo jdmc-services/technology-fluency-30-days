@@ -59,3 +59,6 @@ Interview: What is the difference between authentication and object-level author
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+Topic 2, Topic 11

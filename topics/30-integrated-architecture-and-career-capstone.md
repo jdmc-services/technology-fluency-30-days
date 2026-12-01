@@ -63,3 +63,6 @@ Interview: Which part did you build, what failed, how did you verify the correct
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+Topic 1, Topic 2, Topic 9, Topic 11, Topic 17, Topic 23, Topic 28, Topic 29

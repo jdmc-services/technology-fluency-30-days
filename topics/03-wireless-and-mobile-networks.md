@@ -59,3 +59,6 @@ Interview: What would you check when Wi-Fi shows full bars but a user cannot rea
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+Topic 2

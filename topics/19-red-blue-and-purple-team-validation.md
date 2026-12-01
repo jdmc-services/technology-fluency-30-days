@@ -60,3 +60,6 @@ Interview: How would you investigate a benign test that produced no expected ale
 
 ## Portfolio evidence
 Use the [portfolio guide](../guides/portfolio.md). Submit original input, decisions, tests, actual results, limitations and source attribution. Clearly label modeled, planned and performed work.
+
+## Suggested prerequisites
+Topic 17, Topic 18

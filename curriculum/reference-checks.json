@@ -1,0 +1,526 @@
+{
+  "checked_date": "2026-12-01",
+  "scope": "Official reference reachability, not content quality or endorsement",
+  "results": [
+    {
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "status": 200,
+      "final_url": "https://aistudio.google.com/docs"
+    },
+    {
+      "url": "https://attack.mitre.org/",
+      "status": 200,
+      "final_url": "https://attack.mitre.org/"
+    },
+    {
+      "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://business.comcast.com/learn/internet",
+      "status": 200,
+      "final_url": "https://business.comcast.com/learn/internet"
+    },
+    {
+      "url": "https://cloud.google.com/architecture/framework",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://cloud.google.com/vertex-ai/docs",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/incident-response",
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/projects/incident-response"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/207/final"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+    },
+    {
+      "url": "https://developer.hashicorp.com/vault/docs",
+      "status": 200,
+      "final_url": "https://developer.hashicorp.com/vault/docs"
+    },
+    {
+      "url": "https://developer.okta.com/docs/",
+      "status": 200,
+      "final_url": "https://developer.okta.com/"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "status": 200,
+      "final_url": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "url": "https://docs.ansible.com/",
+      "status": 200,
+      "final_url": "https://docs.ansible.com/"
+    },
+    {
+      "url": "https://docs.docker.com/learn/paths/get-started-with-docker-containers/",
+      "status": 200,
+      "final_url": "https://docs.docker.com/learn/paths/get-started-with-docker-containers/"
+    },
+    {
+      "url": "https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account",
+      "status": 200,
+      "final_url": "https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account"
+    },
+    {
+      "url": "https://docs.github.com/en/get-started/using-github/hello-world",
+      "status": 200,
+      "final_url": "https://docs.github.com/en/get-started/using-github/hello-world"
+    },
+    {
+      "url": "https://docs.gitlab.com/",
+      "status": 200,
+      "final_url": "https://docs.gitlab.com/"
+    },
+    {
+      "url": "https://docs.langchain.com/",
+      "status": 200,
+      "final_url": "https://docs.langchain.com/"
+    },
+    {
+      "url": "https://docs.llamaindex.ai/",
+      "status": 200,
+      "final_url": "https://developers.llamaindex.ai/python/framework/"
+    },
+    {
+      "url": "https://docs.openssl.org/",
+      "status": 200,
+      "final_url": "https://docs.openssl.org/"
+    },
+    {
+      "url": "https://docs.opnsense.org/",
+      "status": 200,
+      "final_url": "https://docs.opnsense.org/"
+    },
+    {
+      "url": "https://docs.paloaltonetworks.com/",
+      "status": 200,
+      "final_url": "https://docs.paloaltonetworks.com/"
+    },
+    {
+      "url": "https://docs.python.org/3/library/csv.html",
+      "status": 200,
+      "final_url": "https://docs.python.org/3/library/csv.html"
+    },
+    {
+      "url": "https://docs.python.org/3/library/hashlib.html",
+      "status": 200,
+      "final_url": "https://docs.python.org/3/library/hashlib.html"
+    },
+    {
+      "url": "https://docs.redhat.com/",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://docs.splunk.com/",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://docs.velociraptor.app/",
+      "status": 200,
+      "final_url": "https://docs.velociraptor.app/"
+    },
+    {
+      "url": "https://documentation.ubuntu.com/server/",
+      "status": 200,
+      "final_url": "https://ubuntu.com/server/docs/"
+    },
+    {
+      "url": "https://documentation.wazuh.com/",
+      "status": 200,
+      "final_url": "https://documentation.wazuh.com/current/index.html"
+    },
+    {
+      "url": "https://genai.owasp.org/",
+      "status": 200,
+      "final_url": "https://genai.owasp.org/"
+    },
+    {
+      "url": "https://git-scm.com/doc",
+      "status": 200,
+      "final_url": "https://git-scm.com/doc"
+    },
+    {
+      "url": "https://glpi-project.org/",
+      "status": 200,
+      "final_url": "https://www.glpi-project.org/en/"
+    },
+    {
+      "url": "https://help.ui.com/",
+      "status": 200,
+      "final_url": "https://help.ui.com/hc/en-us"
+    },
+    {
+      "url": "https://kubernetes.io/docs/concepts/",
+      "status": 200,
+      "final_url": "https://kubernetes.io/docs/concepts/"
+    },
+    {
+      "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+      "status": 200,
+      "final_url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"
+    },
+    {
+      "url": "https://learn.jamf.com/",
+      "status": 200,
+      "final_url": "https://learn.jamf.com/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/foundry/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/backup/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/backup/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/sentinel/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/azure/sentinel/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/copilot/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/copilot/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/identity/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/entra/identity/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/intune/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/intune/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoftteams/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/microsoftteams/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-bi/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/power-bi/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/powershell/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/powershell/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/purview/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/security/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/security/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/training/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/browse/?terms=artificial%20intelligence",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/training/browse/?terms=artificial%20intelligence"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/networking-overview",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/networking-overview"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/windows-server/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/networking/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/windows-server/networking/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/backup-approaches",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/backup-approaches"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements",
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements"
+    },
+    {
+      "url": "https://owasp.org/www-project-api-security/",
+      "status": 200,
+      "final_url": "https://owasp.org/projects/api-security-project"
+    },
+    {
+      "url": "https://platform.openai.com/docs/",
+      "status": 200,
+      "final_url": "https://developers.openai.com/api/docs"
+    },
+    {
+      "url": "https://portswigger.net/web-security",
+      "status": 200,
+      "final_url": "https://portswigger.net/web-security"
+    },
+    {
+      "url": "https://pve.proxmox.com/pve-docs/",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://restic.readthedocs.io/en/stable/",
+      "status": 200,
+      "final_url": "https://restic.readthedocs.io/en/stable/"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/",
+      "status": 200,
+      "final_url": "https://scikit-learn.org/stable/"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "status": 200,
+      "final_url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    },
+    {
+      "url": "https://tutorials.ptnetacad.net/",
+      "status": 200,
+      "final_url": "https://tutorials.ptnetacad.net/"
+    },
+    {
+      "url": "https://www.apc.com/",
+      "status": 200,
+      "final_url": "https://www.se.com/ww/en/brands/apc/?ref_url=/"
+    },
+    {
+      "url": "https://www.atlassian.com/incident-management",
+      "status": 200,
+      "final_url": "https://www.atlassian.com/incident-management"
+    },
+    {
+      "url": "https://www.atlassian.com/software/jira/service-management",
+      "status": 200,
+      "final_url": "https://www.atlassian.com/software/jira/service-management"
+    },
+    {
+      "url": "https://www.audiocodes.com/",
+      "status": 200,
+      "final_url": "https://www.audiocodes.com/"
+    },
+    {
+      "url": "https://www.business.att.com/products/att-dedicated-internet.html",
+      "status": 200,
+      "final_url": "https://www.business.att.com/products/att-dedicated-internet"
+    },
+    {
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://www.cisco.com/site/us/en/products/collaboration/index.html",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://www.cisco.com/site/us/en/products/networking/wireless/index.html",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://www.dell.com/",
+      "status": 200,
+      "final_url": "https://www.dell.com/en-us"
+    },
+    {
+      "url": "https://www.eaton.com/",
+      "status": 200,
+      "final_url": "https://www.eaton.com/country.html"
+    },
+    {
+      "url": "https://www.fortinet.com/products/sd-wan",
+      "status": 403,
+      "note": "HTTP error; investigate 404; authorization or bot denials require manual review"
+    },
+    {
+      "url": "https://www.greenbone.net/",
+      "status": 200,
+      "final_url": "https://www.greenbone.net/"
+    },
+    {
+      "url": "https://www.hp.com/",
+      "status": 200,
+      "final_url": "https://www.hp.com/us-en/home.html"
+    },
+    {
+      "url": "https://www.juniper.net/documentation/product/us/en/mist/",
+      "status": 200,
+      "final_url": "https://networkingdocs.hpe.com/documentation/product/us/en/mist/"
+    },
+    {
+      "url": "https://www.keycloak.org/documentation",
+      "status": 200,
+      "final_url": "https://www.keycloak.org/documentation"
+    },
+    {
+      "url": "https://www.lenovo.com/",
+      "status": 200,
+      "final_url": "https://www.lenovo.com/us/en/"
+    },
+    {
+      "url": "https://www.netacad.com/",
+      "status": 200,
+      "final_url": "https://www.netacad.com/"
+    },
+    {
+      "url": "https://www.netacad.com/cisco-packet-tracer",
+      "status": 200,
+      "final_url": "https://www.netacad.com/cisco-packet-tracer"
+    },
+    {
+      "url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000",
+      "status": 200,
+      "final_url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer/1000"
+    },
+    {
+      "url": "https://www.nist.gov/cyberframework",
+      "status": 200,
+      "final_url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "status": 200,
+      "final_url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "url": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+      "status": 200,
+      "final_url": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    {
+      "url": "https://www.qualys.com/",
+      "status": 200,
+      "final_url": "https://www.qualys.com/"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc1034",
+      "status": 200,
+      "final_url": "https://www.rfc-editor.org/info/rfc1034/"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "status": 200,
+      "final_url": "https://www.rfc-editor.org/info/rfc1122/"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc2131",
+      "status": 200,
+      "final_url": "https://www.rfc-editor.org/info/rfc2131/"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc3261",
+      "status": 200,
+      "final_url": "https://www.rfc-editor.org/info/rfc3261/"
+    },
+    {
+      "url": "https://www.servicenow.com/",
+      "status": 200,
+      "final_url": "https://www.servicenow.com/"
+    },
+    {
+      "url": "https://www.soti.net/",
+      "status": 200,
+      "final_url": "https://soti.net/"
+    },
+    {
+      "url": "https://www.sqlite.org/docs.html",
+      "status": 200,
+      "final_url": "https://www.sqlite.org/docs.html"
+    },
+    {
+      "url": "https://www.tenable.com/",
+      "status": 200,
+      "final_url": "https://www.tenable.com/"
+    },
+    {
+      "url": "https://www.veeam.com/",
+      "status": 200,
+      "final_url": "https://www.veeam.com/"
+    },
+    {
+      "url": "https://www.verizon.com/business/products/internet/",
+      "status": 200,
+      "final_url": "https://www.verizon.com/business/products/internet/"
+    },
+    {
+      "url": "https://www.vertiv.com/",
+      "status": 200,
+      "final_url": "https://www.vertiv.com/en-us/"
+    },
+    {
+      "url": "https://www.wireshark.org/docs/",
+      "status": 200,
+      "final_url": "https://www.wireshark.org/docs/"
+    }
+  ]
+}
